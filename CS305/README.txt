@@ -1,0 +1,16 @@
+  /$$$$$$  /$$$$$$$  /$$$$$$$$ /$$$$$$$$ /$$      /$$ /$$$$$$  /$$$$$$        /$$$$$$$$ /$$$$$$ /$$   /$$  /$$$$$$  /$$   /$$  /$$$$$$  /$$$$$$  /$$$$$$  /$$      
+ /$$__  $$| $$__  $$|__  $$__/| $$_____/| $$$    /$$$|_  $$_/ /$$__  $$      | $$_____/|_  $$_/| $$$ | $$ /$$__  $$| $$$ | $$ /$$__  $$|_  $$_/ /$$__  $$| $$      
+| $$  \ $$| $$  \ $$   | $$   | $$      | $$$$  /$$$$  | $$  | $$  \__/      | $$        | $$  | $$$$| $$| $$  \ $$| $$$$| $$| $$  \__/  | $$  | $$  \ $$| $$      
+| $$$$$$$$| $$$$$$$/   | $$   | $$$$$   | $$ $$/$$ $$  | $$  |  $$$$$$       | $$$$$     | $$  | $$ $$ $$| $$$$$$$$| $$ $$ $$| $$        | $$  | $$$$$$$$| $$      
+| $$__  $$| $$__  $$   | $$   | $$__/   | $$  $$$| $$  | $$   \____  $$      | $$__/     | $$  | $$  $$$$| $$__  $$| $$  $$$$| $$        | $$  | $$__  $$| $$      
+| $$  | $$| $$  \ $$   | $$   | $$      | $$\  $ | $$  | $$   /$$  \ $$      | $$        | $$  | $$\  $$$| $$  | $$| $$\  $$$| $$    $$  | $$  | $$  | $$| $$      
+| $$  | $$| $$  | $$   | $$   | $$$$$$$$| $$ \/  | $$ /$$$$$$|  $$$$$$/      | $$       /$$$$$$| $$ \  $$| $$  | $$| $$ \  $$|  $$$$$$/ /$$$$$$| $$  | $$| $$$$$$$$
+|__/  |__/|__/  |__/   |__/   |________/|__/     |__/|______/ \______/       |__/      |______/|__/  \__/|__/  |__/|__/  \__/ \______/ |______/|__/  |__/|________/
+                                                                                                                                                                   
+                                                                                                                                                                   
+                                                                                                                                                                   
+Artemis Financial wants to improve the security of its existing software application by identifying vulnerabilities and implementing secure communication and cryptographic practices. I learned to evaluate reported vulnerabilities and distinguish actual issues from false positives. Secure coding is important because it protects sensitive information, customers, and a company's reputation. The most challenging part was understanding reported CVEs and determining whether they applied to the application. This taught me the importance of investigating vulnerabilities instead of just accepting every finding at face value.
+
+I implemented HTTPS using TLS, added SHA-256 hashing, and reviewed dependency vulnerabilities. In the future, I would use OWASP Dependency Check and the National Vulnerability Database to identify and evaluate security risks. I tested the application using both HTTP and HTTPS and verified that the hashing endpoint continued to function. I also reviewed dependency reports after making changes to check for additional vulnerabilities. Java's MessageDigest and SecureRandom classes, Java Keytool, Spring Boot configuration, and OWASP Dependency-Check are tools I can apply to future projects.
+
+I could show employers my Spring Boot application, HTTPS configuration, SHA-256 implementation, and vulnerability assessment results to demonstrate my experience improving application security.
